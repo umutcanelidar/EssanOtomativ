@@ -4,30 +4,10 @@ import { ArrowUpRight } from 'lucide-react';
 import './Showcase.css';
 
 const categories = [
-    {
-        id: 1,
-        name: 'Fren Sistemleri',
-        image: 'https://images.unsplash.com/photo-1635398282361-9f9393e9eac1?auto=format&fit=crop&w=500&q=80',
-        itemCount: '1,200+ Ürün'
-    },
-    {
-        id: 2,
-        name: 'Motor Parçaları',
-        image: 'https://images.unsplash.com/photo-1606555198884-bb97bd66acc4?auto=format&fit=crop&w=500&q=80',
-        itemCount: '3,400+ Ürün'
-    },
-    {
-        id: 3,
-        name: 'Süspansiyon',
-        image: 'https://images.unsplash.com/photo-1629851614275-0e318cf301f2?auto=format&fit=crop&w=500&q=80',
-        itemCount: '850+ Ürün'
-    },
-    {
-        id: 4,
-        name: 'Elektrik & Akü',
-        image: 'https://images.unsplash.com/photo-1590439162986-778ea2ca2e6b?auto=format&fit=crop&w=500&q=80',
-        itemCount: '920+ Ürün'
-    }
+    { id: 1, name: 'Fren Sistemleri', image: '/brakes.png', itemCount: '1,200+ Ürün' },
+    { id: 2, name: 'Motor Parçaları', image: '/engine.png', itemCount: '3,400+ Ürün' },
+    { id: 3, name: 'Süspansiyon', image: '/suspension.png', itemCount: '850+ Ürün' },
+    { id: 4, name: 'Elektrik & Akü', image: '/battery.png', itemCount: '920+ Ürün' }
 ];
 
 const Showcase = () => {
@@ -63,7 +43,6 @@ const Showcase = () => {
                         Tümünü Gör <ArrowUpRight size={18} />
                     </motion.button>
                 </div>
-
                 <div className="showcase-grid">
                     {categories.map((cat, index) => (
                         <motion.div
@@ -89,9 +68,7 @@ const Showcase = () => {
                                 <span className="item-count">{cat.itemCount}</span>
                                 <motion.div
                                     className="arrow-icon-circle"
-                                    variants={{
-                                        hover: { x: 5, y: -5, backgroundColor: "var(--accent-color)" }
-                                    }}
+                                    variants={{ hover: { x: 5, y: -5, backgroundColor: "var(--accent-color)" } }}
                                 >
                                     <ArrowUpRight size={20} />
                                 </motion.div>
@@ -103,5 +80,4 @@ const Showcase = () => {
         </section>
     );
 };
-
 export default Showcase;

@@ -6,7 +6,6 @@ import './Footer.css';
 const Footer = () => {
     return (
         <footer className="site-footer">
-            {/* CTA SECTION */}
             <div className="cta-wrapper container">
                 <motion.div
                     className="cta-glass glass"
@@ -17,7 +16,7 @@ const Footer = () => {
                 >
                     <div className="cta-content">
                         <h2 className="cta-title">Aracınız İçin <span className="gradient-text-accent">En İyisini</span> İstiyorsanız, Doğru Yerdesiniz.</h2>
-                        <p className="cta-desc">Binlerce orijinal yedek parça ve oto servis ekipmanı TakımDeposu güvencesiyle tek tık uzağınızda.</p>
+                        <p className="cta-desc">Binlerce orijinal yedek parça ve oto servis ekipmanı Essan Otomotiv güvencesiyle tek tık uzağınızda.</p>
                     </div>
                     <div className="cta-actions">
                         <button className="btn btn-primary btn-lg">Hemen Alışverişe Başla</button>
@@ -26,7 +25,6 @@ const Footer = () => {
                 </motion.div>
             </div>
 
-            {/* FOOTER LINKS MAIN */}
             <div className="footer-main">
                 <div className="container footer-grid">
                     <div className="footer-brand">
@@ -34,7 +32,7 @@ const Footer = () => {
                             <div className="logo-icon">
                                 <Rocket size={24} color="var(--accent-color)" />
                             </div>
-                            <span className="logo-text gradient-text">TakımDeposu</span>
+                            <span className="logo-text gradient-text">EssanOtomotiv</span>
                         </div>
                         <p className="brand-desc">
                             Otomotiv servis ekipmanları, lifleri ve profesyonel el aletlerinde Türkiye'nin bir numaralı tedarik sitesi. Profesyoneller için tasarlandı.
@@ -80,12 +78,10 @@ const Footer = () => {
                 </div>
             </div>
 
-            {/* COPYRIGHT */}
             <div className="footer-copyright text-center">
-                <p>&copy; {new Date().getFullYear()} TakımDeposu. Tüm Hakları Saklıdır.</p>
+                <p>&copy; {new Date().getFullYear()} Essan Otomotiv. Tüm Hakları Saklıdır.</p>
             </div>
         </footer>
     );
 };
-
 export default Footer;

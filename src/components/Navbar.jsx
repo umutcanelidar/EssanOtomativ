@@ -18,7 +18,6 @@ const Navbar = () => {
     return (
         <nav className={`navbar ${scrolled ? 'glass scrolled' : ''}`}>
             <div className="container navbar-content">
-                {/* Logo */}
                 <motion.div
                     className="logo-container"
                     initial={{ opacity: 0, x: -20 }}
@@ -28,10 +27,9 @@ const Navbar = () => {
                     <div className="logo-icon">
                         <Rocket size={24} color="var(--accent-color)" />
                     </div>
-                    <span className="logo-text gradient-text">TakımDeposu</span>
+                    <span className="logo-text gradient-text">EssanOtomotiv</span>
                 </motion.div>
 
-                {/* Desktop Links */}
                 <motion.div
                     className="nav-links desktop-only"
                     initial={{ opacity: 0, y: -10 }}
@@ -44,7 +42,6 @@ const Navbar = () => {
                     <a href="#hakkimizda" className="nav-link">Hakkımızda</a>
                 </motion.div>
 
-                {/* Actions */}
                 <motion.div
                     className="nav-actions"
                     initial={{ opacity: 0, x: 20 }}
@@ -67,7 +64,6 @@ const Navbar = () => {
                 </motion.div>
             </div>
 
-            {/* Mobile Menu */}
             <AnimatePresence>
                 {mobileMenuOpen && (
                     <motion.div
@@ -91,5 +87,4 @@ const Navbar = () => {
         </nav>
     );
 };
-
 export default Navbar;
